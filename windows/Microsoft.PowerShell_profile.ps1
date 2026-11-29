@@ -39,6 +39,19 @@ if (-not (Get-Command git-extras -ErrorAction SilentlyContinue)) {
     Remove-Variable gitCmd
 }
 
+# yazi on Windows detects file types with Git for Windows' file.exe, which it
+# finds through YAZI_FILE_ONE rather than PATH.
+if (-not $env:YAZI_FILE_ONE -and (Get-Command yazi -CommandType Application -ErrorAction SilentlyContinue)) {
+    $gitCmd = Get-Command git -CommandType Application -ErrorAction SilentlyContinue
+    if ($gitCmd) {
+        $gitRoot = Split-Path (Split-Path (Split-Path (& git --exec-path) -Parent) -Parent) -Parent
+        $gitFile = Join-Path $gitRoot 'usr\bin\file.exe'
+        if (Test-Path -LiteralPath $gitFile) { $env:YAZI_FILE_ONE = $gitFile }
+        Remove-Variable gitRoot, gitFile
+    }
+    Remove-Variable gitCmd
+}
+
 # Re-read it without restarting the shell, for when you toggle the OS theme
 # mid-session.
 function Update-Theme {

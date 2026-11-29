@@ -5,6 +5,14 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [1.12.0] - 2026-11-29
+
+### Added
+
+- Install yazi and poppler from the macOS bootstrap ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
+- Install yazi from its official APT repository, and poppler-utils, from the WSL bootstrap ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
+- Point yazi at Git for Windows' `file.exe` in Git Bash and the PowerShell profile ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
+
 ## [1.11.0] - 2026-11-17
 
 ### Added
