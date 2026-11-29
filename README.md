@@ -115,6 +115,18 @@ The POSIX shells load `shared/shell/`. On macOS and WSL, the first use of nvm, N
 | `myip`                | Print the public IP address                      |
 | `reload`              | Restart the shell in place                       |
 
+### Yazi
+
+[Yazi](https://yazi-rs.github.io) is a terminal file manager. Run `yazi`; Poppler adds PDF previews.
+
+| Platform | Install                                                                                  |
+| -------- | ---------------------------------------------------------------------------------------- |
+| macOS    | `./macos/bootstrap.sh` installs `yazi` and `poppler`                                     |
+| WSL      | `./wsl/bootstrap.sh` adds the yazi APT repository, installs `yazi` and `poppler-utils`   |
+| Windows  | `winget install -e --id sxyazi.yazi` and `winget install -e --id oschwartz10612.Poppler` |
+
+On Windows, `windows/bashrc` and the PowerShell profile point `YAZI_FILE_ONE` at Git for Windows' `file.exe`. Reopen the terminal after installing.
+
 ## Prompt
 
 Starship is configured to stay quiet outside projects. Language versions appear only in projects that use them, and Git information only inside repositories.

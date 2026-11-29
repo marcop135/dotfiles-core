@@ -5,6 +5,14 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [Unreleased]
+
+### Added
+
+- Install yazi and poppler from the macOS bootstrap.
+- Install yazi from its official APT repository, and poppler-utils, from the WSL bootstrap.
+- Point yazi at Git for Windows' `file.exe` in Git Bash and the PowerShell profile.
+
 ## [1.11.0] - 2026-11-17
 
 ### Added

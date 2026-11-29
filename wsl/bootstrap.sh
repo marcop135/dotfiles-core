@@ -45,6 +45,20 @@ section() { printf '\n== %s ==\n' "$1"; }
 
 $APPLY || echo 'Dry run. Nothing will change. Re-run with --apply.'
 
+# ---------- yazi APT repo ----------
+# yazi is not in the Ubuntu 24.04 archive, so it comes from the project's own
+# signed stable-channel APT repo, https://github.com/yazi-rs/builds. The step
+# runs before the package list so yazi installs in the same single call. The
+# key is fetched to a file rather than piped, so a failed download stops the
+# script instead of leaving an empty keyring behind.
+section 'yazi apt repo'
+if [[ -f /etc/apt/sources.list.d/yazi.list ]]; then
+  echo '  already configured, skipping.'
+else
+  run sudo curl -fsSL -o /usr/share/keyrings/yazi-keyring.gpg https://yazi-rs.github.io/builds/yazi-keyring.gpg
+  run sh -c "echo 'deb [signed-by=/usr/share/keyrings/yazi-keyring.gpg] https://yazi-rs.github.io/builds/ stable main' | sudo tee /etc/apt/sources.list.d/yazi.list >/dev/null"
+fi
+
 # ---------- Packages ----------
 # One list, one apt-get call. Splitting it into several is slower and makes a
 # partial failure harder to reason about.
@@ -65,6 +79,8 @@ PACKAGES=(
   python3-pip
   pipx
   git-extras        # git summary, git undo, and the other git-extras commands
+  poppler-utils     # pdftoppm, for PDF previews in yazi
+  yazi              # terminal file manager, from the APT repo added above
 )
 
 section 'apt packages'
