@@ -25,6 +25,13 @@ if ! command -v git-extras >/dev/null 2>&1 && [ -f /mingw64/bin/git-extras ]; th
   export PATH="$PATH:/mingw64/bin"
 fi
 
+# yazi on Windows detects file types with Git for Windows' file.exe, which it
+# finds through YAZI_FILE_ONE rather than PATH.
+if [ -z "${YAZI_FILE_ONE-}" ] && command -v yazi >/dev/null 2>&1 && [ -f /usr/bin/file.exe ]; then
+  YAZI_FILE_ONE="$(cygpath -w /usr/bin/file.exe)"
+  export YAZI_FILE_ONE
+fi
+
 # ---------- bash options ----------
 export HISTFILE="$HOME/.bash_history"
 export HISTCONTROL=ignoreboth:erasedups   # No duplicates, no leading-space commands.

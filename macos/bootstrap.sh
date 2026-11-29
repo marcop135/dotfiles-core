@@ -111,6 +111,8 @@ FORMULAE=(
   htop
   lazygit     # Git terminal UI
   lazydocker  # Docker terminal UI; needs a running Docker engine
+  yazi        # terminal file manager
+  poppler     # pdftoppm, for PDF previews in yazi
   pipx        # pulls a Homebrew python3 with it
   starship    # the prompt; see shared/starship.toml
 )
