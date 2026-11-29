@@ -9,9 +9,9 @@
 
 ### Added
 
-- Install yazi and poppler from the macOS bootstrap.
-- Install yazi from its official APT repository, and poppler-utils, from the WSL bootstrap.
-- Point yazi at Git for Windows' `file.exe` in Git Bash and the PowerShell profile.
+- Install yazi and poppler from the macOS bootstrap ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
+- Install yazi from its official APT repository, and poppler-utils, from the WSL bootstrap ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
+- Point yazi at Git for Windows' `file.exe` in Git Bash and the PowerShell profile ([#62](https://github.com/marcop135/dotfiles-core/pull/62), [#61](https://github.com/marcop135/dotfiles-core/issues/61)).
 
 ## [1.11.0] - 2026-11-17
 
