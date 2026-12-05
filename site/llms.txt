@@ -22,7 +22,7 @@ Repository: https://github.com/marcop135/dotfiles-core
 
 ## Facts
 
-- Platforms: macOS (zsh), Windows (Git Bash and PowerShell), WSL (bash). 3 platforms, 4 shells, 11 symlinks.
+- Platforms: macOS (zsh), Windows (Git Bash and PowerShell), WSL (bash). 3 platforms, 4 shells, 15 symlinks.
 - `scripts/modules.conf` is the only manifest; `scripts/install.sh`, `scripts/install.ps1`, and `scripts/check.sh` all read it.
 - Installers are a dry run by default; `--apply` (or `-Apply` in PowerShell) is the only thing that writes.
 - Nothing is deleted: an existing target is renamed to `<target>.bak.<timestamp>`.

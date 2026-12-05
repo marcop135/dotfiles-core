@@ -67,19 +67,23 @@ Install one module with `--only shell`, or skip one with `--skip prompt`. PowerS
 
 `scripts/modules.conf` is the single manifest used by both installers and `check.sh`.
 
-| Module   | Source                                     | Installed as                   | Environment          |
-| -------- | ------------------------------------------ | ------------------------------ | -------------------- |
-| `shell`  | `macos/zshrc`                              | `~/.zshrc`                     | macOS                |
-| `shell`  | `windows/bashrc`                           | `~/.bashrc`                    | Git Bash             |
-| `shell`  | `windows/bash_profile`                     | `~/.bash_profile`              | Git Bash             |
-| `shell`  | `wsl/bashrc`                               | `~/.bashrc`                    | WSL                  |
-| `shell`  | `windows/Microsoft.PowerShell_profile.ps1` | `$PROFILE.CurrentUserAllHosts` | PowerShell           |
-| `prompt` | `shared/starship.toml`                     | `~/.config/starship.toml`      | macOS, WSL           |
-| `prompt` | `windows/starship.toml`                    | `~/.config/starship.toml`      | Git Bash, PowerShell |
-| `git`    | `shared/git/gitconfig`                     | `~/.gitconfig`                 | all                  |
-| `git`    | `shared/git/ignore`                        | `~/.config/git/ignore`         | all                  |
-| `claude` | `shared/claude/CLAUDE.md`                  | `~/.claude/CLAUDE.md`          | all                  |
-| `claude` | `shared/claude/settings.json`              | `~/.claude/settings.json`      | all                  |
+| Module   | Source                                     | Installed as                               | Environment          |
+| -------- | ------------------------------------------ | ------------------------------------------ | -------------------- |
+| `shell`  | `macos/zshrc`                              | `~/.zshrc`                                 | macOS                |
+| `shell`  | `windows/bashrc`                           | `~/.bashrc`                                | Git Bash             |
+| `shell`  | `windows/bash_profile`                     | `~/.bash_profile`                          | Git Bash             |
+| `shell`  | `wsl/bashrc`                               | `~/.bashrc`                                | WSL                  |
+| `shell`  | `windows/Microsoft.PowerShell_profile.ps1` | `$PROFILE.CurrentUserAllHosts`             | PowerShell           |
+| `prompt` | `shared/starship.toml`                     | `~/.config/starship.toml`                  | macOS, WSL           |
+| `prompt` | `windows/starship.toml`                    | `~/.config/starship.toml`                  | Git Bash, PowerShell |
+| `git`    | `shared/git/gitconfig`                     | `~/.gitconfig`                             | all                  |
+| `git`    | `shared/git/ignore`                        | `~/.config/git/ignore`                     | all                  |
+| `claude` | `shared/claude/CLAUDE.md`                  | `~/.claude/CLAUDE.md`                      | all                  |
+| `claude` | `shared/claude/settings.json`              | `~/.claude/settings.json`                  | all                  |
+| `yazi`   | `shared/yazi/theme.toml`                   | `~/.config/yazi/theme.toml`                | macOS, WSL           |
+| `yazi`   | `shared/yazi/init.lua`                     | `~/.config/yazi/init.lua`                  | macOS, WSL           |
+| `yazi`   | `shared/yazi/theme.toml`                   | `~/AppData/Roaming/yazi/config/theme.toml` | Git Bash, PowerShell |
+| `yazi`   | `shared/yazi/init.lua`                     | `~/AppData/Roaming/yazi/config/init.lua`   | Git Bash, PowerShell |
 
 Files are linked, not copied. The repository remains the source of truth after installation.
 
@@ -126,6 +130,8 @@ The POSIX shells load `shared/shell/`. On macOS and WSL, the first use of nvm, N
 | Windows  | `winget install -e --id sxyazi.yazi` and `winget install -e --id oschwartz10612.Poppler` |
 
 On Windows, `windows/bashrc` and the PowerShell profile point `YAZI_FILE_ONE` at Git for Windows' `file.exe`. Reopen the terminal after installing.
+
+The installers link `shared/yazi/theme.toml` and `shared/yazi/init.lua`: a lazygit-style layout with rounded panes, a green focused pane, and a key-hint line. The Windows target is `%APPDATA%\yazi\config`.
 
 ## Prompt
 
@@ -175,6 +181,7 @@ Tracked configuration sources local overrides last, so local values win without 
 | `~/.config/starship.toml` | none                                              |
 | `~/.config/git/ignore`    | none                                              |
 | `~/.claude/settings.json` | none, use project `.claude/settings.local.json`   |
+| `~/.config/yazi/`         | none                                              |
 
 Create the shared shell override from the example:
 
@@ -263,6 +270,7 @@ A change to the PowerShell installer also runs `.\scripts\test-install.ps1`.
 │   ├── claude/
 │   ├── git/
 │   ├── shell/
+│   ├── yazi/
 │   └── starship.toml
 ├── scripts/
 │   ├── check.sh
