@@ -5,6 +5,13 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [Unreleased]
+
+### Added
+
+- Link a lazygit-style yazi theme and layout on macOS and WSL ([#65](https://github.com/marcop135/dotfiles-core/pull/65), [#64](https://github.com/marcop135/dotfiles-core/issues/64)).
+- Link the same yazi theme and layout into `%APPDATA%yazinfig` on Git Bash and PowerShell ([#65](https://github.com/marcop135/dotfiles-core/pull/65), [#64](https://github.com/marcop135/dotfiles-core/issues/64)).
+
 ## [1.12.0] - 2026-11-29
 
 ### Added
