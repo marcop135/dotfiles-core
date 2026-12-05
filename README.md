@@ -131,7 +131,7 @@ The POSIX shells load `shared/shell/`. On macOS and WSL, the first use of nvm, N
 
 On Windows, `windows/bashrc` and the PowerShell profile point `YAZI_FILE_ONE` at Git for Windows' `file.exe`. Reopen the terminal after installing.
 
-The installers link `shared/yazi/theme.toml` and `shared/yazi/init.lua`: a lazygit-style layout with rounded panes, a green focused pane, and a key-hint line. The Windows target is `%APPDATA%yazinfig`.
+The installers link `shared/yazi/theme.toml` and `shared/yazi/init.lua`: a lazygit-style layout with rounded panes, a green focused pane, and a key-hint line. The Windows target is `%APPDATA%\yazi\config`.
 
 ## Prompt
 

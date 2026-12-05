@@ -10,7 +10,7 @@
 ### Added
 
 - Link a lazygit-style yazi theme and layout on macOS and WSL ([#65](https://github.com/marcop135/dotfiles-core/pull/65), [#64](https://github.com/marcop135/dotfiles-core/issues/64)).
-- Link the same yazi theme and layout into `%APPDATA%yazinfig` on Git Bash and PowerShell ([#65](https://github.com/marcop135/dotfiles-core/pull/65), [#64](https://github.com/marcop135/dotfiles-core/issues/64)).
+- Link the same yazi theme and layout into `%APPDATA%\yazi\config` on Git Bash and PowerShell ([#65](https://github.com/marcop135/dotfiles-core/pull/65), [#64](https://github.com/marcop135/dotfiles-core/issues/64)).
 
 ## [1.12.0] - 2026-11-29
 
