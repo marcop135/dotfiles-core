@@ -18,11 +18,11 @@ Both installers read `scripts/modules.conf` and link, never copy. zsh and both b
 
 | Platform | Shells | Shell entry points | Links |
 | --- | --- | --- | --- |
-| macOS | zsh | `~/.zshrc` | 6 |
-| Windows | Git Bash, PowerShell | `~/.bashrc`, `~/.bash_profile`, `$PROFILE` | 7 from Git Bash, 6 from PowerShell |
-| WSL | bash | `~/.bashrc` | 6 |
+| macOS | zsh | `~/.zshrc` | 8 |
+| Windows | Git Bash, PowerShell | `~/.bashrc`, `~/.bash_profile`, `$PROFILE` | 9 from Git Bash, 8 from PowerShell |
+| WSL | bash | `~/.bashrc` | 8 |
 
-Plus five on every platform: `~/.config/starship.toml`, `~/.gitconfig`, `~/.config/git/ignore`, `~/.claude/CLAUDE.md`, `~/.claude/settings.json`.
+Plus five on every platform: `~/.config/starship.toml`, `~/.gitconfig`, `~/.config/git/ignore`, `~/.claude/CLAUDE.md`, `~/.claude/settings.json`. Each platform also links two yazi files.
 
 ## Safe to run on a machine you care about
 

@@ -1,0 +1,82 @@
+#:schema https://yazi-rs.github.io/schemas/theme.json
+# Lazygit defaults: green bold focused border (init.lua), default-colour idle
+# borders, blue selected-line background, grey selection in unfocused panes,
+# blue key hints, flat bottom line, green bold popup borders.
+
+[mgr]
+border_style   = { fg = "reset" }
+count_copied   = { fg = "green" }
+count_cut      = { fg = "red" }
+count_selected = { fg = "yellow" }
+
+[tabs]
+active   = { fg = "green", bold = true }
+inactive = { fg = "reset", bold = false }
+
+[mode]
+select_main = { fg = "red", bold = true }
+unset_main  = { fg = "red", bold = true }
+
+# Hex white, not ANSI "white": light palettes (One Half Light) remap ANSI white to dark grey.
+[indicator]
+current = { fg = "#ffffff", bg = "#1565c0", bold = true }
+parent  = { fg = "#ffffff", bg = "#4a4a4a", bold = true }
+preview = { fg = "#ffffff", bg = "#4a4a4a", bold = true }
+padding = { open = "", close = "" } # rounded bar ends (Powerline glyphs, in Cascadia Code)
+
+[which]
+border = { fg = "green", bold = true }
+
+[confirm]
+border  = { fg = "green", bold = true }
+title   = { fg = "green", bold = true }
+btn_yes = { bg = "blue", bold = true }
+
+[spot]
+border = { fg = "green", bold = true }
+title  = { fg = "green", bold = true }
+
+[pick]
+border = { fg = "green", bold = true }
+active = { bg = "blue", bold = true }
+
+[input]
+border = { fg = "green", bold = true }
+title  = { fg = "green", bold = true }
+
+[cmp]
+border = { fg = "green", bold = true }
+active = { bg = "blue", bold = true }
+
+[tasks]
+border  = { fg = "green", bold = true }
+title   = { fg = "green", bold = true }
+hovered = { bg = "blue", bold = true }
+
+[help]
+border  = { fg = "green", bold = true }
+hovered = { bg = "blue", bold = true }
+
+# Preset rules, except directories are bold in the default colour, as in
+# lazygit's file tree, instead of dark blue.
+[filetype]
+rules = [
+	{ mime = "**/image/*", fg = "yellow" },
+	{ mime = "**/{audio,video}/*", fg = "magenta" },
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "red" },
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "cyan" },
+	{ mime = "vfs/{absent,stale}", fg = "gray" },
+	{ url = "*", is = "orphan", bg = "red" },
+	{ url = "*", is = "exec", fg = "green" },
+	{ url = "*", is = "dummy", bg = "red" },
+	{ url = "*/", is = "dummy", bg = "red" },
+	{ url = "*/", bold = true },
+]
+
+# No icons: Cascadia Code has Powerline glyphs but not Nerd Font file icons.
+[icon]
+globs = []
+dirs  = []
+files = []
+exts  = []
+conds = []

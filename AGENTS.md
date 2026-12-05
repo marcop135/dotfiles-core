@@ -71,6 +71,7 @@ Nothing is ever deleted. A target that already exists is renamed to
     shared/shell/   POSIX sh, sourced by all four shells
     shared/git/     gitconfig and the global ignore file
     shared/claude/  the two files Claude Code reads at user scope
+    shared/yazi/    the yazi theme and layout
     macos/          zshrc, bootstrap
     windows/        bashrc, bash_profile, PowerShell profile, starship
     wsl/            bashrc, bootstrap, wsl.conf examples
