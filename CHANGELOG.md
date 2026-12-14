@@ -9,14 +9,14 @@
 
 ### Added
 
-- List local and remote-tracking branches with `git branches` and tags by version with `git tags`.
-- Add `git co` for checkout and `git cob` to create and switch to a branch.
+- List local and remote-tracking branches with `git branches` and tags by version with `git tags` ([#70](https://github.com/marcop135/dotfiles-core/pull/70), [#67](https://github.com/marcop135/dotfiles-core/issues/67)).
+- Add `git co` for checkout and `git cob` to create and switch to a branch ([#70](https://github.com/marcop135/dotfiles-core/pull/70), [#67](https://github.com/marcop135/dotfiles-core/issues/67)).
 
 ### Changed
 
-- Use concise Claude Code replies and hide spinner tips and turn durations.
-- Show how to preview symlinks before running the installer in write mode.
-- Document how Grok Build and Cursor load the repository instructions.
+- Use concise Claude Code replies and hide spinner tips and turn durations ([#71](https://github.com/marcop135/dotfiles-core/pull/71), [#68](https://github.com/marcop135/dotfiles-core/issues/68)).
+- Show how to preview symlinks before running the installer in write mode ([#69](https://github.com/marcop135/dotfiles-core/pull/69)).
+- Document how Grok Build and Cursor load the repository instructions ([#69](https://github.com/marcop135/dotfiles-core/pull/69)).
 
 ## [1.13.0] - 2026-12-05
 
