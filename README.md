@@ -147,6 +147,15 @@ Starship is configured to stay quiet outside projects. Language versions appear 
 
 `shared/git/gitconfig` holds portable settings and `shared/git/ignore` the global ignores. No Git identity is stored in this repository; put yours in `~/.gitconfig.local`.
 
+Git aliases work in every shell:
+
+| Command | Action |
+| --- | --- |
+| `git branches` | List local and remote-tracking branches |
+| `git tags` | Show tags and their summaries, highest version first |
+| `git co main` | Check out `main` |
+| `git cob feat/example` | Create and switch to `feat/example` |
+
 ## Claude Code
 
 `CLAUDE.md` and `settings.json` are linked into `~/.claude/` as user-level defaults. A project's own `CLAUDE.md` or `AGENTS.md` is read afterward and takes precedence.
