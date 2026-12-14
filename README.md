@@ -166,6 +166,7 @@ Git aliases work in every shell:
 `settings.json` deliberately contains no allow list: command grants stay machine-specific rather than copied from a public repository. It also:
 
 - disables telemetry, error reporting, and the auto-updater
+- uses the Concise output style and hides spinner tips and turn durations
 - follows the terminal theme and prevents automatic commit trailers
 - enables `acceptEdits`, while commands still require approval
 - disables bypass-permissions mode and auto mode
