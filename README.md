@@ -8,6 +8,10 @@ One shared `sh` layer, platform-specific shell entrypoints, one manifest, and sy
 
 Overview and quick start: [dotfiles.marcopontili.com](https://dotfiles.marcopontili.com)
 
+---
+
+Preview the links from the [cloned repository](#install). Run `./scripts/install.sh` in zsh or bash, or `.\scripts\install.ps1` in PowerShell. Neither command changes your files.
+
 ## Why
 
 I use a Mac and a Windows machine that also runs WSL. Without a shared source of truth, shell and tool configuration gradually diverges.

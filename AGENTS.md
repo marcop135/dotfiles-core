@@ -3,7 +3,8 @@
 Shell, prompt, and git configuration for macOS (zsh), Windows Git Bash, WSL
 (bash), and Windows PowerShell. It covers two machines, three platforms, and
 four rc files.
-`README.md` is the document for people; this is the working contract.
+Run `grok -p "<prompt>"` (Grok Build) or `agent -p "<prompt>"` (Cursor)
+from the repository root. Both read this file. See `README.md` for setup.
 
 ## The gate
 
