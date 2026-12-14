@@ -7,6 +7,11 @@
 
 ## [Unreleased]
 
+### Added
+
+- List local and remote-tracking branches with `git branches` and tags by version with `git tags`.
+- Add `git co` for checkout and `git cob` to create and switch to a branch.
+
 ### Changed
 
 - Show how to preview symlinks before running the installer in write mode.

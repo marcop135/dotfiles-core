@@ -61,7 +61,7 @@ The repository stays the only copy: an edit to `~/.zshrc` shows in `git diff`, a
 
 ### Where do my own aliases go?
 
-In `~/.shell.local`, or `profile.local.ps1` next to the PowerShell profile. Both load last, so they win.
+Put shell aliases in `~/.shell.local` or `profile.local.ps1` for PowerShell. Use `~/.gitconfig.local` for Git aliases. The shared defaults include `git branches`, `git tags`, `git co` and `git cob`.
 
 ### How do I update it?
 
