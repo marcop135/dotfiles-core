@@ -5,6 +5,19 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [1.14.0] - 2026-12-14
+
+### Added
+
+- List local and remote-tracking branches with `git branches` and tags by version with `git tags`.
+- Add `git co` for checkout and `git cob` to create and switch to a branch.
+
+### Changed
+
+- Use concise Claude Code replies and hide spinner tips and turn durations.
+- Show how to preview symlinks before running the installer in write mode.
+- Document how Grok Build and Cursor load the repository instructions.
+
 ## [1.13.0] - 2026-12-05
 
 ### Added

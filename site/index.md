@@ -61,7 +61,7 @@ The repository stays the only copy: an edit to `~/.zshrc` shows in `git diff`, a
 
 ### Where do my own aliases go?
 
-In `~/.shell.local`, or `profile.local.ps1` next to the PowerShell profile. Both load last, so they win.
+Put shell aliases in `~/.shell.local` or `profile.local.ps1` for PowerShell. Use `~/.gitconfig.local` for Git aliases. The shared defaults include `git branches`, `git tags`, `git co` and `git cob`.
 
 ### How do I update it?
 
@@ -69,7 +69,7 @@ In `~/.shell.local`, or `profile.local.ps1` next to the PowerShell profile. Both
 
 ### What does the Claude Code part do?
 
-It links `CLAUDE.md` and `settings.json`: telemetry and auto-update off, commands behind approval, and secret files, `rm -rf`, force-push, and pushes to `main` denied. A safety floor, not a sandbox.
+It links `CLAUDE.md` and `settings.json`, selects Concise output and hides spinner tips and turn durations. Telemetry and auto-updates are off. Commands require approval. Rules block access to secrets, `rm -rf`, force pushes and pushes to `main`.
 
 ## Links
 

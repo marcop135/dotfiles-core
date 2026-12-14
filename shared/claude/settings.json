@@ -6,6 +6,9 @@
     "DISABLE_AUTOUPDATER": "1"
   },
   "theme": "auto",
+  "outputStyle": "Concise",
+  "spinnerTipsEnabled": false,
+  "showTurnDuration": false,
   "includeCoAuthoredBy": false,
   "permissions": {
     "defaultMode": "acceptEdits",

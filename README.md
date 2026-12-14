@@ -8,6 +8,10 @@ One shared `sh` layer, platform-specific shell entrypoints, one manifest, and sy
 
 Overview and quick start: [dotfiles.marcopontili.com](https://dotfiles.marcopontili.com)
 
+---
+
+Preview the links from the [cloned repository](#install). Run `./scripts/install.sh` in zsh or bash, or `.\scripts\install.ps1` in PowerShell. Neither command changes your files.
+
 ## Why
 
 I use a Mac and a Windows machine that also runs WSL. Without a shared source of truth, shell and tool configuration gradually diverges.
@@ -143,6 +147,15 @@ Starship is configured to stay quiet outside projects. Language versions appear 
 
 `shared/git/gitconfig` holds portable settings and `shared/git/ignore` the global ignores. No Git identity is stored in this repository; put yours in `~/.gitconfig.local`.
 
+Git aliases work in every shell:
+
+| Command | Action |
+| --- | --- |
+| `git branches` | List local and remote-tracking branches |
+| `git tags` | Show tags and their summaries, highest version first |
+| `git co main` | Check out `main` |
+| `git cob feat/example` | Create and switch to `feat/example` |
+
 ## Claude Code
 
 `CLAUDE.md` and `settings.json` are linked into `~/.claude/` as user-level defaults. A project's own `CLAUDE.md` or `AGENTS.md` is read afterward and takes precedence.
@@ -153,6 +166,7 @@ Starship is configured to stay quiet outside projects. Language versions appear 
 `settings.json` deliberately contains no allow list: command grants stay machine-specific rather than copied from a public repository. It also:
 
 - disables telemetry, error reporting, and the auto-updater
+- uses the Concise output style and hides spinner tips and turn durations
 - follows the terminal theme and prevents automatic commit trailers
 - enables `acceptEdits`, while commands still require approval
 - disables bypass-permissions mode and auto mode

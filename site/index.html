@@ -118,7 +118,7 @@
           "name": "Where do my own aliases go?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In ~/.shell.local, or profile.local.ps1 next to the PowerShell profile. Both load last, so they win."
+            "text": "Put shell aliases in ~/.shell.local or profile.local.ps1 for PowerShell. Use ~/.gitconfig.local for Git aliases. The shared defaults include git branches, git tags, git co and git cob."
           }
         },
         {
@@ -134,7 +134,7 @@
           "name": "What does the Claude Code part do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It links CLAUDE.md and settings.json: telemetry and auto-update off, commands behind approval, and secret files, rm -rf, force-push, and pushes to main denied. A safety floor, not a sandbox."
+            "text": "It links CLAUDE.md and settings.json, selects Concise output and hides spinner tips and turn durations. Telemetry and auto-updates are off. Commands require approval. Rules block access to secrets, rm -rf, force pushes and pushes to main."
           }
         }
       ]
@@ -356,7 +356,7 @@ cd ~/code/dotfiles-core
           </details>
           <details>
             <summary>Where do my own aliases go?</summary>
-            <p>In <code>~/.shell.local</code>, or <code>profile.local.ps1</code> next to the PowerShell profile. Both load last, so they win.</p>
+            <p>Put shell aliases in <code>~/.shell.local</code> or <code>profile.local.ps1</code> for PowerShell. Use <code>~/.gitconfig.local</code> for Git aliases. The shared defaults include <code>git branches</code>, <code>git tags</code>, <code>git co</code> and <code>git cob</code>.</p>
           </details>
           <details>
             <summary>How do I update it?</summary>
@@ -364,7 +364,7 @@ cd ~/code/dotfiles-core
           </details>
           <details>
             <summary>What does the Claude Code part do?</summary>
-            <p>It links <code>CLAUDE.md</code> and <code>settings.json</code>: telemetry and auto-update off, commands behind approval, and secret files, <code>rm -rf</code>, force-push, and pushes to <code>main</code> denied. A safety floor, not a sandbox.</p>
+            <p>It links <code>CLAUDE.md</code> and <code>settings.json</code>, selects Concise output and hides spinner tips and turn durations. Telemetry and auto-updates are off. Commands require approval. Rules block access to secrets, <code>rm -rf</code>, force pushes and pushes to <code>main</code>.</p>
           </details>
         </div>
       </div>
