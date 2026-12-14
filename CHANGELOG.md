@@ -14,6 +14,7 @@
 
 ### Changed
 
+- Use concise Claude Code replies and hide spinner tips and turn durations.
 - Show how to preview symlinks before running the installer in write mode.
 - Document how Grok Build and Cursor load the repository instructions.
 

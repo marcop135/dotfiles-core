@@ -69,7 +69,7 @@ Put shell aliases in `~/.shell.local` or `profile.local.ps1` for PowerShell. Use
 
 ### What does the Claude Code part do?
 
-It links `CLAUDE.md` and `settings.json`: telemetry and auto-update off, commands behind approval, and secret files, `rm -rf`, force-push, and pushes to `main` denied. A safety floor, not a sandbox.
+It links `CLAUDE.md` and `settings.json`, selects Concise output and hides spinner tips and turn durations. Telemetry and auto-updates are off. Commands require approval. Rules block access to secrets, `rm -rf`, force pushes and pushes to `main`.
 
 ## Links
 
